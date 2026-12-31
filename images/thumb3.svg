@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11998e"/>
+      <stop offset="100%" stop-color="#38ef7d"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#g3)"/>
+  <rect x="20" y="25" width="280" height="130" rx="12" fill="rgba(0,0,0,0.22)"/>
+  <text x="40" y="74" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#d4ffea">FLEXBOX &amp; GRID</text>
+  <text x="40" y="104" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#ffffff">CSS Layout Guide</text>
+  <text x="40" y="130" font-family="Arial, sans-serif" font-size="16" fill="#e6fff2">Step-by-Step Tutorial</text>
+</svg>

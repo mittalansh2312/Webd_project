@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <defs>
+    <linearGradient id="g6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7971e"/>
+      <stop offset="100%" stop-color="#ffd200"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#g6)"/>
+  <rect x="22" y="28" width="276" height="124" rx="10" fill="rgba(0,0,0,0.2)"/>
+  <text x="40" y="72" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">PYTHON BASICS</text>
+  <text x="40" y="102" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Learn Python in</text>
+  <text x="40" y="130" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">15 Minutes!</text>
+</svg>

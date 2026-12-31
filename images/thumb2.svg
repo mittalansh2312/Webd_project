@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3c72"/>
+      <stop offset="100%" stop-color="#2a5298"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#g2)"/>
+  <circle cx="250" cy="90" r="55" fill="rgba(255,255,255,0.08)"/>
+  <circle cx="250" cy="90" r="35" fill="rgba(255,255,255,0.12)"/>
+  <text x="24" y="65" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#90cdf4">LO-FI RADIO</text>
+  <text x="24" y="98" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Beats to Study</text>
+  <text x="24" y="126" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">&amp; Code To</text>
+</svg>
