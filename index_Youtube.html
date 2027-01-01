@@ -1,245 +1,248 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spotify - Web Player: Music for everyone</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Home Page - Web Designing Project (25VA151)</title>
+  <!-- External CSS (Experiment 6-10) -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-    <!-- Top Navigation Bar -->
-    <header class="navbar">
-        <div class="nav-left">
-            <a href="#" class="logo-link">
-                <img src="images/spotify-logo.svg" alt="Spotify Logo" class="logo-img">
-                <span class="logo-text">Spotify</span>
-            </a>
-        </div>
+  <!-- Hidden Checkbox for Mobile Menu Toggle (Experiment 10 Extended: Checkbox Hack) -->
+  <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
 
-        <div class="nav-center">
-            <a href="#" class="home-btn" title="Home">&#8962;</a>
-            <form class="search-box" action="#" method="get">
-                <span class="search-icon">&#128269;</span>
-                <input type="text" placeholder="What do you want to play?" class="search-input">
-            </form>
-        </div>
+  <!-- ================= TOP NAVIGATION BAR (Experiment 8 & 10: Flexbox) ================= -->
+  <header class="navbar">
+    <div class="nav-left">
+      <!-- Hamburger label linked to checkbox -->
+      <label for="menu-toggle" class="hamburger-btn" title="Toggle Menu">&#9776;</label>
 
-        <!-- Checkbox Hack for Mobile Hamburger Menu -->
-        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
-        <label for="menu-toggle" class="hamburger-btn">&#9776;</label>
-
-        <nav class="nav-right">
-            <ul class="nav-links">
-                <li><a href="#">Premium</a></li>
-                <li><a href="#">Support</a></li>
-                <li><a href="#">Download</a></li>
-            </ul>
-            <span class="nav-divider">|</span>
-            <div class="nav-actions">
-                <a href="#" class="signup-link">Sign up</a>
-                <button type="button" class="login-btn">Log in</button>
-            </div>
-        </nav>
-    </header>
-
-    <!-- Main Container: Sidebar + Main Content -->
-    <div class="main-container">
-
-        <!-- Left Sidebar (Your Library) -->
-        <aside class="sidebar">
-            <div class="library-header">
-                <h2>Your Library</h2>
-                <button type="button" class="add-btn" title="Create playlist or folder">+</button>
-            </div>
-
-            <div class="sidebar-card">
-                <h3>Create your first playlist</h3>
-                <p>It's easy, we'll help you</p>
-                <button type="button" class="pill-btn">Create playlist</button>
-            </div>
-
-            <div class="sidebar-card">
-                <h3>Let's find some podcasts to follow</h3>
-                <p>We'll keep you updated on new episodes</p>
-                <button type="button" class="pill-btn">Browse podcasts</button>
-            </div>
-
-            <div class="sidebar-footer">
-                <ul class="legal-links">
-                    <li><a href="#">Legal</a></li>
-                    <li><a href="#">Safety &amp; Privacy Center</a></li>
-                    <li><a href="#">Privacy Policy</a></li>
-                    <li><a href="#">Cookies</a></li>
-                    <li><a href="#">About Ads</a></li>
-                    <li><a href="#">Accessibility</a></li>
-                </ul>
-                <button type="button" class="lang-btn">&#127760; English</button>
-            </div>
-        </aside>
-
-        <!-- Main Home Content -->
-        <main class="main-content">
-
-            <!-- Category Filter Pills -->
-            <div class="filter-bar">
-                <button type="button" class="filter-pill active">All</button>
-                <button type="button" class="filter-pill">Music</button>
-                <button type="button" class="filter-pill">Podcasts</button>
-            </div>
-
-            <!-- Section 1: Trending Songs / Popular Albums -->
-            <section class="music-section">
-                <div class="section-header">
-                    <h2>Popular albums and singles</h2>
-                    <a href="https://open.spotify.com/section/0JQ5DAuChZYPe9iDhh2mJz" target="_blank" class="show-all">Show all</a>
-                </div>
-
-                <div class="card-grid">
-                    <a href="https://open.spotify.com/album/151w1FgRZfnKZA9FEcg9Z3" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/album-1.jpg" alt="Midnights">
-                        </div>
-                        <h3>Midnights</h3>
-                        <p>Taylor Swift</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/album/0Rkv5iqjF2uenfL0OVB8hg" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/album-2.jpg" alt="Aashiqui 2">
-                        </div>
-                        <h3>Aashiqui 2</h3>
-                        <p>Mithoon, Ankit Tiwari, Jeet Gannguli</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/album-3.jpg" alt="Starboy">
-                        </div>
-                        <h3>Starboy</h3>
-                        <p>The Weeknd, Daft Punk</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/album/5KF4xCxDD8ip003hoatFT9" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/album-4.jpg" alt="GLORY">
-                        </div>
-                        <h3>GLORY</h3>
-                        <p>Yo Yo Honey Singh</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/album-5.jpg" alt="Shape of You">
-                        </div>
-                        <h3>Shape of You</h3>
-                        <p>Ed Sheeran</p>
-                    </a>
-                </div>
-            </section>
-
-            <!-- Section 2: Popular Artists (Circular Images) -->
-            <section class="music-section">
-                <div class="section-header">
-                    <h2>Popular artists</h2>
-                    <a href="https://open.spotify.com/section/0JQ5DAnM3wGh0gz1MXnu3C" target="_blank" class="show-all">Show all</a>
-                </div>
-
-                <div class="card-grid">
-                    <a href="https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/artist-1.jpg" alt="Arijit Singh" class="artist-img">
-                        </div>
-                        <h3>Arijit Singh</h3>
-                        <p>Artist</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/artist-2.jpg" alt="Pritam" class="artist-img">
-                        </div>
-                        <h3>Pritam</h3>
-                        <p>Artist</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/artist-3.jpg" alt="A.R. Rahman" class="artist-img">
-                        </div>
-                        <h3>A.R. Rahman</h3>
-                        <p>Artist</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/artist-4.jpg" alt="Taylor Swift" class="artist-img">
-                        </div>
-                        <h3>Taylor Swift</h3>
-                        <p>Artist</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/artist-5.jpg" alt="The Weeknd" class="artist-img">
-                        </div>
-                        <h3>The Weeknd</h3>
-                        <p>Artist</p>
-                    </a>
-                </div>
-            </section>
-
-            <!-- Section 3: Featured Charts -->
-            <section class="music-section">
-                <div class="section-header">
-                    <h2>Featured Charts</h2>
-                    <a href="https://open.spotify.com/section/0JQ5DAudkNjCgYMM0TZXDw" target="_blank" class="show-all">Show all</a>
-                </div>
-
-                <div class="card-grid">
-                    <a href="https://open.spotify.com/playlist/37i9dQZEVXbMDoHDwVN2tF" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/chart-1.jpg" alt="Top 50 - Global">
-                        </div>
-                        <h3>Top 50 - Global</h3>
-                        <p>Your daily update of the most played tracks right now.</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/playlist/37i9dQZEVXbLZ52XmnySJg" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/chart-2.jpg" alt="Top 50 - India">
-                        </div>
-                        <h3>Top 50 - India</h3>
-                        <p>Your daily update of the most played tracks in India.</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/playlist/37i9dQZEVXbMDoHDwVN2tF" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/chart-3.jpg" alt="Mega Hit Mix">
-                        </div>
-                        <h3>Mega Hit Mix</h3>
-                        <p>A mega mix of 75 favorites from the last few years!</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/playlist/37i9dQZF1DX0XUsuxWHRQd" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/chart-4.jpg" alt="RapCaviar">
-                        </div>
-                        <h3>RapCaviar</h3>
-                        <p>New music from Kendrick Lamar, Drake and more.</p>
-                    </a>
-
-                    <a href="https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M" target="_blank" class="music-card">
-                        <div class="cover-box">
-                            <img src="images/chart-5.jpg" alt="Today's Top Hits">
-                        </div>
-                        <h3>Today's Top Hits</h3>
-                        <p>The biggest hits on Spotify right now.</p>
-                    </a>
-                </div>
-            </section>
-
-        </main>
+      <!-- YouTube Logo using simple HTML & CSS -->
+      <a href="index.html" class="logo" title="YouTube Home">
+        <span class="logo-play">&#9654;</span>
+        <span class="logo-text">YouTube</span>
+        <span class="country-code">IN</span>
+      </a>
     </div>
+
+    <!-- Search Bar (Experiment 4 & 5: Form, input, placeholder, button) -->
+    <div class="nav-center">
+      <form class="search-form" action="https://www.youtube.com/results" method="get" target="_blank">
+        <input type="text" name="search_query" placeholder="Search trailers, movies..." required />
+        <button type="submit" class="search-btn">Search</button>
+      </form>
+    </div>
+
+    <!-- Right Controls -->
+    <div class="nav-right">
+      <a href="https://www.youtube.com/feed/trending" target="_blank" class="nav-btn">+ Create</a>
+      <span class="user-avatar" title="1st Year Student">S</span>
+    </div>
+  </header>
+
+  <!-- ================= PAGE CONTAINER ================= -->
+  <div class="page-layout">
+
+    <!-- LEFT SIDEBAR (Experiment 1 & 2: nav + Unordered List ul/li + Hyperlinks) -->
+    <aside class="sidebar">
+      <nav aria-label="Sidebar Navigation">
+        <ul class="sidebar-list">
+          <li><a href="index.html" class="sidebar-link active">&#127968; Home</a></li>
+          <li><a href="https://www.youtube.com/shorts" target="_blank" class="sidebar-link">&#9889; Shorts</a></li>
+          <li><a href="https://www.youtube.com/feed/subscriptions" target="_blank" class="sidebar-link">&#128250; Subscriptions</a></li>
+        </ul>
+
+        <hr class="sidebar-divider" />
+
+        <h3 class="sidebar-heading">You</h3>
+        <ul class="sidebar-list">
+          <li><a href="https://www.youtube.com/feed/history" target="_blank" class="sidebar-link">&#128338; History</a></li>
+          <li><a href="https://www.youtube.com/playlist?list=WL" target="_blank" class="sidebar-link">&#9200; Watch Later</a></li>
+          <li><a href="https://www.youtube.com/playlist?list=LL" target="_blank" class="sidebar-link">&#128077; Liked Videos</a></li>
+        </ul>
+
+        <hr class="sidebar-divider" />
+
+        <h3 class="sidebar-heading">Explore</h3>
+        <ul class="sidebar-list">
+          <li><a href="https://www.youtube.com/results?search_query=movie+trailers" target="_blank" class="sidebar-link">&#127916; Trailers</a></li>
+          <li><a href="https://www.youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ" target="_blank" class="sidebar-link">&#127925; Music</a></li>
+          <li><a href="https://www.youtube.com/gaming" target="_blank" class="sidebar-link">&#127918; Gaming</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main-content">
+
+      <!-- Category Chips (Experiment 7: display: inline-block) -->
+      <section class="category-bar" aria-label="Categories">
+        <a href="index.html" class="chip active">All</a>
+        <a href="https://www.youtube.com/results?search_query=ramayana+official+trailer" target="_blank" class="chip">Ramayana</a>
+        <a href="https://www.youtube.com/results?search_query=avengers+doomsday+trailer" target="_blank" class="chip">Avengers: Doomsday</a>
+        <a href="https://www.youtube.com/results?search_query=dune+official+trailer" target="_blank" class="chip">Dune</a>
+        <a href="https://www.youtube.com/results?search_query=marvel+official+trailers" target="_blank" class="chip">Marvel</a>
+        <a href="https://www.youtube.com/results?search_query=sci+fi+movie+trailers" target="_blank" class="chip">Sci-Fi</a>
+        <a href="https://www.youtube.com/results?search_query=4k+movie+trailers" target="_blank" class="chip">4K Trailers</a>
+      </section>
+
+      <!-- Video Grid (Experiment 9: Responsive CSS Grid - 4 cols desktop, 2 tablet, 1 mobile) -->
+      <section class="video-grid">
+
+        <!-- Video Card 1: Ramayana -->
+        <article class="video-card">
+          <a href="https://www.youtube.com/watch?v=42tDHKICVOM" target="_blank" class="card-link">
+            <div class="thumbnail-box">
+              <img src="https://img.youtube.com/vi/42tDHKICVOM/hqdefault.jpg" alt="Ramayana: The Legend of Prince Rama Official 4K Trailer" />
+              <span class="duration">02:15</span>
+            </div>
+            <div class="video-info">
+              <div class="channel-avatar" style="background-color: #d97706;">RM</div>
+              <div class="video-details">
+                <h3 class="video-title">Ramayana: The Legend of Prince Rama | Official 4K Trailer</h3>
+                <p class="channel-name">Geek Pictures India</p>
+                <p class="video-meta">4.2M views &bull; Official Trailer</p>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- Video Card 2: Dune: Part Two -->
+        <article class="video-card">
+          <a href="https://www.youtube.com/watch?v=Way9Dexny3w" target="_blank" class="card-link">
+            <div class="thumbnail-box">
+              <img src="https://img.youtube.com/vi/Way9Dexny3w/hqdefault.jpg" alt="Dune: Part Two Official Trailer" />
+              <span class="duration">03:03</span>
+            </div>
+            <div class="video-info">
+              <div class="channel-avatar" style="background-color: #b45309;">WB</div>
+              <div class="video-details">
+                <h3 class="video-title">Dune: Part Two | Official Trailer</h3>
+                <p class="channel-name">Warner Bros. Pictures</p>
+                <p class="video-meta">38M views &bull; Official Trailer</p>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- Video Card 3: Deadpool & Wolverine -->
+        <article class="video-card">
+          <a href="https://www.youtube.com/watch?v=Idh8n5XuYIA" target="_blank" class="card-link">
+            <div class="thumbnail-box">
+              <img src="https://img.youtube.com/vi/Idh8n5XuYIA/hqdefault.jpg" alt="Deadpool & Wolverine Official Trailer" />
+              <span class="duration">02:39</span>
+            </div>
+            <div class="video-info">
+              <div class="channel-avatar" style="background-color: #dc2626;">MV</div>
+              <div class="video-details">
+                <h3 class="video-title">Deadpool &amp; Wolverine | Official Trailer</h3>
+                <p class="channel-name">Marvel Entertainment</p>
+                <p class="video-meta">31M views &bull; Official Trailer</p>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- Video Card 4: Oppenheimer -->
+        <article class="video-card">
+          <a href="https://www.youtube.com/watch?v=uYPbbksJxIg" target="_blank" class="card-link">
+            <div class="thumbnail-box">
+              <img src="https://img.youtube.com/vi/uYPbbksJxIg/hqdefault.jpg" alt="Oppenheimer Official Trailer" />
+              <span class="duration">03:07</span>
+            </div>
+            <div class="video-info">
+              <div class="channel-avatar" style="background-color: #1f2937;">UP</div>
+              <div class="video-details">
+                <h3 class="video-title">Oppenheimer | New Official Trailer</h3>
+                <p class="channel-name">Universal Pictures</p>
+                <p class="video-meta">62M views &bull; Official Trailer</p>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- Video Card 5: Interstellar -->
+        <article class="video-card">
+          <a href="https://www.youtube.com/watch?v=zSWdZVtXT7E" target="_blank" class="card-link">
+            <div class="thumbnail-box">
+              <img src="https://img.youtube.com/vi/zSWdZVtXT7E/hqdefault.jpg" alt="Interstellar Official Trailer" />
+              <span class="duration">02:54</span>
+            </div>
+            <div class="video-info">
+              <div class="channel-avatar" style="background-color: #1d4ed8;">PM</div>
+              <div class="video-details">
+                <h3 class="video-title">Interstellar - Official Theatrical Trailer</h3>
+                <p class="channel-name">Paramount Movies</p>
+                <p class="video-meta">45M views &bull; Official Trailer</p>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- Video Card 6: Spider-Man: Across the Spider-Verse -->
+        <article class="video-card">
+          <a href="https://www.youtube.com/watch?v=cqGjhVJWtEg" target="_blank" class="card-link">
+            <div class="thumbnail-box">
+              <img src="https://img.youtube.com/vi/cqGjhVJWtEg/hqdefault.jpg" alt="Spider-Man Across the Spider-Verse Official Trailer" />
+              <span class="duration">02:30</span>
+            </div>
+            <div class="video-info">
+              <div class="channel-avatar" style="background-color: #e11d48;">SP</div>
+              <div class="video-details">
+                <h3 class="video-title">SPIDER-MAN: ACROSS THE SPIDER-VERSE - Official Trailer</h3>
+                <p class="channel-name">Sony Pictures Entertainment</p>
+                <p class="video-meta">41M views &bull; Official Trailer</p>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- Video Card 7: Avatar: The Way of Water -->
+        <article class="video-card">
+          <a href="https://www.youtube.com/watch?v=d9MyW72ELq0" target="_blank" class="card-link">
+            <div class="thumbnail-box">
+              <img src="https://img.youtube.com/vi/d9MyW72ELq0/hqdefault.jpg" alt="Avatar The Way of Water Official Trailer" />
+              <span class="duration">02:28</span>
+            </div>
+            <div class="video-info">
+              <div class="channel-avatar" style="background-color: #0284c7;">AV</div>
+              <div class="video-details">
+                <h3 class="video-title">Avatar: The Way of Water | Official Trailer</h3>
+                <p class="channel-name">Avatar</p>
+                <p class="video-meta">58M views &bull; Official Trailer</p>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- Video Card 8: The Batman -->
+        <article class="video-card">
+          <a href="https://www.youtube.com/watch?v=mqqft2x_Aa4" target="_blank" class="card-link">
+            <div class="thumbnail-box">
+              <img src="https://img.youtube.com/vi/mqqft2x_Aa4/hqdefault.jpg" alt="The Batman Main Trailer" />
+              <span class="duration">02:39</span>
+            </div>
+            <div class="video-info">
+              <div class="channel-avatar" style="background-color: #374151;">DC</div>
+              <div class="video-details">
+                <h3 class="video-title">THE BATMAN &ndash; Main Official Trailer</h3>
+                <p class="channel-name">Warner Bros. Pictures</p>
+                <p class="video-meta">65M views &bull; Official Trailer</p>
+              </div>
+            </div>
+          </a>
+        </article>
+
+      </section>
+
+      <!-- Footer (Experiment 1: Special HTML entities & formatting) -->
+      <footer class="page-footer">
+        <p>&copy; 2026 YouTube Home Page Clone &bull; <b>1st Year Web Designing Project (25VA151)</b></p>
+      </footer>
+
+    </main>
+  </div>
 
 </body>
 </html>
